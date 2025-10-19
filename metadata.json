@@ -1,0 +1,5 @@
+{
+  "name": "CyberSec Pathfinder",
+  "description": "An interactive, mobile-first web application that provides a comprehensive 4-month cybersecurity learning plan, transforming a beginner into a bug bounty hunter. It includes a daily bootcamp schedule, tools checklist, project ideas, and career preparation resources.",
+  "requestFramePermissions": []
+}

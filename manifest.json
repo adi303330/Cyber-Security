@@ -1,0 +1,21 @@
+{
+  "short_name": "CyberPath",
+  "name": "CyberSec Pathfinder",
+  "description": "Your interactive guide to becoming a bug bounty hunter.",
+  "icons": [
+    {
+      "src": "https://storage.googleapis.com/aai-web-samples/app-icons/cyberpath-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://storage.googleapis.com/aai-web-samples/app-icons/cyberpath-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0D1117",
+  "background_color": "#0D1117"
+}
